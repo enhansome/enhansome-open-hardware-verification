@@ -139,7 +139,7 @@ Unbounded verification of safety properties,
 Generation of test benches from cover statements,
 Verification of liveness properties"*
 
-SymbiYosys requires [Yosys](https://github.com/YosysHQ/yosys) ⭐ 4,932 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 (an open
+SymbiYosys requires [Yosys](https://github.com/YosysHQ/yosys) ⭐ 4,934 | 🐛 602 | 🌐 C++ | 📅 2026-11-28 (an open
 source synthesis tool) and one or more formal reasoning engines (listed
 [here](https://symbiyosys.readthedocs.io/en/latest/quickstart.html#prerequisites)to work.
 
@@ -174,7 +174,7 @@ The excellent Icarus Verilog simulator.
 Slower than Verilator, but it supports full 4-state simulation (i.e. X's and
 Z's).
 
-* Link: <https://github.com/steveicarus/iverilog> ⭐ 3,762 | 🐛 235 | 🌐 Verilog | 📅 2026-11-28
+* Link: <https://github.com/steveicarus/iverilog> ⭐ 3,763 | 🐛 238 | 🌐 Verilog | 📅 2026-11-29
 * Write testbenches in: Verilog, or use [cocotb](#cocotb).
 
 ### LibreCores CI
@@ -251,7 +251,7 @@ a preprocessor, a parser, an elaborator for both design and testbench."*
 They either can be developed as plugins (linked with) or use this front-end
 as an intermediate step of their compilation flows"*.
 
-* Link: <https://github.com/chipsalliance/Surelog> ⭐ 481 | 🐛 47 | 🌐 C++ | 📅 2026-11-28
+* Link: <https://github.com/chipsalliance/Surelog> ⭐ 482 | 🐛 47 | 🌐 C++ | 📅 2026-11-29
 * License: Apache 2.0
 * Written In: C++ with Python bindings.
 
@@ -276,9 +276,9 @@ the absence of bugs. It can read Netlists (ISCAS89 format), Verilog, System
 Verilog and SMV files. Properties can be given in LTL or a fragment of System
 Verilog Assertions.*"
 
-* Licence: <https://github.com/diffblue/hw-cbmc/blob/main/LICENSE> ⭐ 120 | 🐛 169 | 🌐 C++ | 📅 2026-11-28
+* Licence: <https://github.com/diffblue/hw-cbmc/blob/main/LICENSE> ⭐ 120 | 🐛 205 | 🌐 C++ | 📅 2026-11-29
 * Link: <http://www.cprover.org/ebmc/>
-  * Source: <https://github.com/diffblue/hw-cbmc> ⭐ 120 | 🐛 169 | 🌐 C++ | 📅 2026-11-28
+  * Source: <https://github.com/diffblue/hw-cbmc> ⭐ 120 | 🐛 205 | 🌐 C++ | 📅 2026-11-29
 * Written in: C++.
 
 **CBMC:**
@@ -289,9 +289,9 @@ Verilog Assertions.*"
 such as Verilog. The verification is performed by unwinding the loops in the
 program and passing the resulting equation to a decision procedure.*"
 
-* Licence: <https://github.com/diffblue/cbmc/blob/develop/LICENSE> ⭐ 1,184 | 🐛 1,095 | 🌐 C++ | 📅 2026-11-28
+* Licence: <https://github.com/diffblue/cbmc/blob/develop/LICENSE> ⭐ 1,185 | 🐛 1,093 | 🌐 C++ | 📅 2026-11-29
 * Link: <http://www.cprover.org/cbmc/>
-  * Source: <https://github.com/diffblue/cbmc> ⭐ 1,184 | 🐛 1,095 | 🌐 C++ | 📅 2026-11-28
+  * Source: <https://github.com/diffblue/cbmc> ⭐ 1,185 | 🐛 1,093 | 🌐 C++ | 📅 2026-11-29
 * Written in: C++.
 
 ### FuseSoC
@@ -358,8 +358,8 @@ Details:
 
 *"cocotb is a coroutine based cosimulation library for writing VHDL and Verilog testbenches in Python."*
 
-* Licence: [Revised BSD License](https://github.com/cocotb/cocotb/blob/master/LICENSE) ⭐ 2,591 | 🐛 399 | 🌐 Python | 📅 2026-11-27
-* Link: <https://github.com/cocotb/cocotb> ⭐ 2,591 | 🐛 399 | 🌐 Python | 📅 2026-11-27
+* Licence: [Revised BSD License](https://github.com/cocotb/cocotb/blob/master/LICENSE) ⭐ 2,593 | 🐛 401 | 🌐 Python | 📅 2026-11-27
+* Link: <https://github.com/cocotb/cocotb> ⭐ 2,593 | 🐛 401 | 🌐 Python | 📅 2026-11-27
 * Implemented in: Python
 * Write Testbeches In: Python
 
@@ -478,7 +478,7 @@ The GitHub organisation includes verification components:
 
 Based partially on [OSVVM](#osvvm)
 
-* License: [Mozilla Public License, v. 2.0.](https://github.com/VUnit/vunit/blob/master/LICENSE.txt) ⭐ 850 | 🐛 283 | 🌐 VHDL | 📅 2026-11-22 baring OSVVM components.
+* License: [Mozilla Public License, v. 2.0.](https://github.com/VUnit/vunit/blob/master/LICENSE.txt) ⭐ 851 | 🐛 285 | 🌐 VHDL | 📅 2026-11-22 baring OSVVM components.
 * Written In: VHDL/Python
 * Write Testbenches In: VHDL/System Verilog
 * Link: <https://vunit.github.io/index.html>
@@ -566,7 +566,7 @@ Bus function model for AMBA APB protocol
 
 ### Antmicro USB Test Suite
 
-"*This is a [Cocotb](https://github.com/cocotb/cocotb) ⭐ 2,591 | 🐛 399 | 🌐 Python | 📅 2026-11-27 based
+"*This is a [Cocotb](https://github.com/cocotb/cocotb) ⭐ 2,593 | 🐛 401 | 🌐 Python | 📅 2026-11-27 based
 USB 1.1 test suite (to be extended to cover higher versions of
 the standard) for FPGA IP, with testbenches for a variety of open
 source USB cores.*"
@@ -621,8 +621,8 @@ efforts for their open source RISC-V CPUs. It's a good place
 to look at how a large verification project is planned and
 organised.
 
-* Github Link: <https://github.com/openhwgroup/core-v-verif> ⭐ 743 | 🐛 169 | 🌐 Assembly | 📅 2026-11-23
-* License: [Solderpad V2](https://github.com/openhwgroup/core-v-verif/blob/master/LICENSE.md) ⭐ 743 | 🐛 169 | 🌐 Assembly | 📅 2026-11-23
+* Github Link: <https://github.com/openhwgroup/core-v-verif> ⭐ 744 | 🐛 169 | 🌐 Assembly | 📅 2026-11-23
+* License: [Solderpad V2](https://github.com/openhwgroup/core-v-verif/blob/master/LICENSE.md) ⭐ 744 | 🐛 169 | 🌐 Assembly | 📅 2026-11-23
 * Verification Strategy Document: <https://core-v-docs-verif-strat.readthedocs.io/en/latest/>
 
 ### LowRISC Style Guides
@@ -688,4 +688,4 @@ can include:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-28._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-11-29._
