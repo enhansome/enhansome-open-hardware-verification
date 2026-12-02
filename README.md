@@ -139,7 +139,7 @@ Unbounded verification of safety properties,
 Generation of test benches from cover statements,
 Verification of liveness properties"*
 
-SymbiYosys requires [Yosys](https://github.com/YosysHQ/yosys) ⭐ 4,937 | 🐛 601 | 🌐 C++ | 📅 2026-12-01 (an open
+SymbiYosys requires [Yosys](https://github.com/YosysHQ/yosys) ⭐ 4,940 | 🐛 598 | 🌐 C++ | 📅 2026-12-02 (an open
 source synthesis tool) and one or more formal reasoning engines (listed
 [here](https://symbiyosys.readthedocs.io/en/latest/quickstart.html#prerequisites)to work.
 
@@ -174,7 +174,7 @@ The excellent Icarus Verilog simulator.
 Slower than Verilator, but it supports full 4-state simulation (i.e. X's and
 Z's).
 
-* Link: <https://github.com/steveicarus/iverilog> ⭐ 3,768 | 🐛 246 | 🌐 Verilog | 📅 2026-11-30
+* Link: <https://github.com/steveicarus/iverilog> ⭐ 3,770 | 🐛 231 | 🌐 Verilog | 📅 2026-12-02
 * Write testbenches in: Verilog, or use [cocotb](#cocotb).
 
 ### LibreCores CI
@@ -214,7 +214,7 @@ similar projects.
 The project also has a Python generator, which, while less capable
 as of the time of this writing, can be run with FOSS HDL simulators.
 
-* Link: <https://github.com/chipsalliance/riscv-dv> ⭐ 1,386 | 🐛 173 | 🌐 Python | 📅 2026-10-28
+* Link: <https://github.com/chipsalliance/riscv-dv> ⭐ 1,387 | 🐛 173 | 🌐 Python | 📅 2026-10-28
 * License: Apache-2.0
 * Written In: SystemVerilog + UVM
 
@@ -251,7 +251,7 @@ a preprocessor, a parser, an elaborator for both design and testbench."*
 They either can be developed as plugins (linked with) or use this front-end
 as an intermediate step of their compilation flows"*.
 
-* Link: <https://github.com/chipsalliance/Surelog> ⭐ 483 | 🐛 47 | 🌐 C++ | 📅 2026-11-30
+* Link: <https://github.com/chipsalliance/Surelog> ⭐ 484 | 🐛 48 | 🌐 C++ | 📅 2026-12-02
 * License: Apache 2.0
 * Written In: C++ with Python bindings.
 
@@ -276,9 +276,9 @@ the absence of bugs. It can read Netlists (ISCAS89 format), Verilog, System
 Verilog and SMV files. Properties can be given in LTL or a fragment of System
 Verilog Assertions.*"
 
-* Licence: <https://github.com/diffblue/hw-cbmc/blob/main/LICENSE> ⭐ 120 | 🐛 191 | 🌐 C++ | 📅 2026-12-01
+* Licence: <https://github.com/diffblue/hw-cbmc/blob/main/LICENSE> ⭐ 120 | 🐛 209 | 🌐 C++ | 📅 2026-12-02
 * Link: <http://www.cprover.org/ebmc/>
-  * Source: <https://github.com/diffblue/hw-cbmc> ⭐ 120 | 🐛 191 | 🌐 C++ | 📅 2026-12-01
+  * Source: <https://github.com/diffblue/hw-cbmc> ⭐ 120 | 🐛 209 | 🌐 C++ | 📅 2026-12-02
 * Written in: C++.
 
 **CBMC:**
@@ -289,9 +289,9 @@ Verilog Assertions.*"
 such as Verilog. The verification is performed by unwinding the loops in the
 program and passing the resulting equation to a decision procedure.*"
 
-* Licence: <https://github.com/diffblue/cbmc/blob/develop/LICENSE> ⭐ 1,185 | 🐛 1,122 | 🌐 C++ | 📅 2026-11-29
+* Licence: <https://github.com/diffblue/cbmc/blob/develop/LICENSE> ⭐ 1,189 | 🐛 1,138 | 🌐 C++ | 📅 2026-11-29
 * Link: <http://www.cprover.org/cbmc/>
-  * Source: <https://github.com/diffblue/cbmc> ⭐ 1,185 | 🐛 1,122 | 🌐 C++ | 📅 2026-11-29
+  * Source: <https://github.com/diffblue/cbmc> ⭐ 1,189 | 🐛 1,138 | 🌐 C++ | 📅 2026-11-29
 * Written in: C++.
 
 ### FuseSoC
@@ -305,15 +305,15 @@ My Opinion: If you need a tool to manage you HDL or testbench dependencies,
 package your IP for easy sharing, or generally just make your hardware design
 and verification life easier, FuseSoC is a great place to start.
 
-* Link: <https://github.com/olofk/fusesoc> ⭐ 1,491 | 🐛 116 | 🌐 Python | 📅 2026-11-27
-* License: [BSD-2-Clause](https://github.com/olofk/fusesoc/blob/master/LICENSE) ⭐ 1,491 | 🐛 116 | 🌐 Python | 📅 2026-11-27
+* Link: <https://github.com/olofk/fusesoc> ⭐ 1,492 | 🐛 116 | 🌐 Python | 📅 2026-11-27
+* License: [BSD-2-Clause](https://github.com/olofk/fusesoc/blob/master/LICENSE) ⭐ 1,492 | 🐛 116 | 🌐 Python | 📅 2026-11-27
 * Written in: Python
 
 ### fsva
 
 "*fsva (FuseSoc Verification Automation) is a tool that aims to automate
 the verification process of libraries and HDL design projects managed
-with [FuseSoc](https://github.com/olofk/fusesoc) ⭐ 1,491 | 🐛 116 | 🌐 Python | 📅 2026-11-27 build tool/system.*"
+with [FuseSoc](https://github.com/olofk/fusesoc) ⭐ 1,492 | 🐛 116 | 🌐 Python | 📅 2026-11-27 build tool/system.*"
 
 * Link: <https://github.com/m-kru/fsva> ⭐ 23 | 🐛 1 | 🌐 VHDL | 📅 2022-07-21
 * License: MIT
@@ -358,8 +358,8 @@ Details:
 
 *"cocotb is a coroutine based cosimulation library for writing VHDL and Verilog testbenches in Python."*
 
-* Licence: [Revised BSD License](https://github.com/cocotb/cocotb/blob/master/LICENSE) ⭐ 2,595 | 🐛 398 | 🌐 Python | 📅 2026-11-30
-* Link: <https://github.com/cocotb/cocotb> ⭐ 2,595 | 🐛 398 | 🌐 Python | 📅 2026-11-30
+* Licence: [Revised BSD License](https://github.com/cocotb/cocotb/blob/master/LICENSE) ⭐ 2,596 | 🐛 392 | 🌐 Python | 📅 2026-12-01
+* Link: <https://github.com/cocotb/cocotb> ⭐ 2,596 | 🐛 392 | 🌐 Python | 📅 2026-12-01
 * Implemented in: Python
 * Write Testbeches In: Python
 
@@ -399,7 +399,7 @@ Listed here are various cocotb plugins for common interfaces or modules:
 | ------------------------------------------------------------------------------------------------------ | ------------------------------------------------------------ | ------- |
 | [AXI Bus](https://github.com/alexforencich/cocotbext-axi) ⭐ 370 \| 🐛 67 \| 🌐 Python \| 📅 2026-08-24 | [Alex Forencich](http://www.alexforencich.com/wiki/en/start) | MIT     |
 | [Ethernet](https://github.com/alexforencich/cocotbext-eth) ⭐ 84 \| 🐛 8 \| 🌐 Python \| 📅 2026-08-28  | [Alex Forencich](http://www.alexforencich.com/wiki/en/start) | MIT     |
-| [PCIe](https://github.com/alexforencich/cocotbext-pcie) ⭐ 219 \| 🐛 17 \| 🌐 Python \| 📅 2026-08-25   | [Alex Forencich](http://www.alexforencich.com/wiki/en/start) | MIT     |
+| [PCIe](https://github.com/alexforencich/cocotbext-pcie) ⭐ 220 \| 🐛 17 \| 🌐 Python \| 📅 2026-08-25   | [Alex Forencich](http://www.alexforencich.com/wiki/en/start) | MIT     |
 
 ### fvutils/pyvsc
 
@@ -426,9 +426,9 @@ Uses the [Yosys/SymbiYosys](#symbiyosys) tools.
 
 There is also an accompanying library of user contributed VIPs: [UVVM\_Community\_VIPs](https://github.com/UVVM/UVVM_Community_VIPs) ⭐ 10 | 🐛 0 | 🌐 VHDL | 📅 2020-01-07.
 
-* License: [MIT](https://github.com/UVVM/UVVM/blob/master/LICENSE) ⭐ 472 | 🐛 8 | 🌐 VHDL | 📅 2026-11-10
-* Supports: [a bunch of stuff](https://github.com/UVVM/UVVM#main-features) ⭐ 472 | 🐛 8 | 🌐 VHDL | 📅 2026-11-10
-* Link: <https://github.com/UVVM/UVVM> ⭐ 472 | 🐛 8 | 🌐 VHDL | 📅 2026-11-10
+* License: [MIT](https://github.com/UVVM/UVVM/blob/master/LICENSE) ⭐ 472 | 🐛 9 | 🌐 VHDL | 📅 2026-11-10
+* Supports: [a bunch of stuff](https://github.com/UVVM/UVVM#main-features) ⭐ 472 | 🐛 9 | 🌐 VHDL | 📅 2026-11-10
+* Link: <https://github.com/UVVM/UVVM> ⭐ 472 | 🐛 9 | 🌐 VHDL | 📅 2026-11-10
 * Written In: VHDL
 * Write Testbenches In: VHDL
 
@@ -539,7 +539,7 @@ Supports master and slave agents, AXI4 and AXI4-Lite protocols.
 Configurable address/data/id widths.
 Supports in/out-of-order responses, delayed responses and read interleaving.
 
-* Link: <https://github.com/taichi-ishitani/tvip-axi> ⭐ 486 | 🐛 8 | 🌐 SystemVerilog | 📅 2026-10-01
+* Link: <https://github.com/taichi-ishitani/tvip-axi> ⭐ 487 | 🐛 8 | 🌐 SystemVerilog | 📅 2026-10-01
 * Written in: SystemVerilog and UVM
 * License: Apache-2.0
 
@@ -552,7 +552,7 @@ them.  Provides test classes (drivers and monitors) to write custom testbenches.
 Provides protocol-compliant multiplexers and demultiplexers to simplify the
 implementation and verification of custom AXI modules.
 
-* Link: <https://github.com/pulp-platform/axi> ⭐ 1,769 | 🐛 73 | 🌐 SystemVerilog | 📅 2026-11-23
+* Link: <https://github.com/pulp-platform/axi> ⭐ 1,771 | 🐛 73 | 🌐 SystemVerilog | 📅 2026-11-23
 * Written in: SystemVerilog
 * License: Solderpad Hardware License v0.51
 
@@ -566,7 +566,7 @@ Bus function model for AMBA APB protocol
 
 ### Antmicro USB Test Suite
 
-"*This is a [Cocotb](https://github.com/cocotb/cocotb) ⭐ 2,595 | 🐛 398 | 🌐 Python | 📅 2026-11-30 based
+"*This is a [Cocotb](https://github.com/cocotb/cocotb) ⭐ 2,596 | 🐛 392 | 🌐 Python | 📅 2026-12-01 based
 USB 1.1 test suite (to be extended to cover higher versions of
 the standard) for FPGA IP, with testbenches for a variety of open
 source USB cores.*"
@@ -631,8 +631,8 @@ These are the style guides used by the
 [LowRISC project](https://www.lowrisc.org/)
 for writing both RTL and UVM based testbenches.
 
-* License: [CC-BY-4.0](https://github.com/lowRISC/style-guides/blob/master/LICENSE) ⭐ 559 | 🐛 22 | 📅 2026-11-25
-* Link: <https://github.com/lowRISC/style-guides> ⭐ 559 | 🐛 22 | 📅 2026-11-25
+* License: [CC-BY-4.0](https://github.com/lowRISC/style-guides/blob/master/LICENSE) ⭐ 559 | 🐛 21 | 📅 2026-12-02
+* Link: <https://github.com/lowRISC/style-guides> ⭐ 559 | 🐛 21 | 📅 2026-12-02
 
 ## Conferences:
 
@@ -688,4 +688,4 @@ can include:
 
 ***
 
-> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-01._
+> _Enhansomed by [enhansome](https://github.com/enhansome) on 2026-12-02._
